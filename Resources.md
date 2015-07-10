@@ -25,8 +25,6 @@ This is where we will store all the links to various tutorials worth visiting:
 
     http://lazyfoo.net/tutorials/SDL/index.php
 
-    These are really old but still good enough.
-
 6. Vector Math:
 
     http://blog.wolfire.com/2009/07/linear-algebra-for-game-developers-part-1/
