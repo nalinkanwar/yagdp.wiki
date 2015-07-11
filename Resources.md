@@ -41,3 +41,8 @@ This is where we will store all the links to various tutorials worth visiting:
     One of my favourite audio creation site for techno.
     http://www.audiotool.com/
 
+9. C++ Dos & Donts:
+
+    http://dev.chromium.org/developers/coding-style/cpp-dos-and-donts
+
+
