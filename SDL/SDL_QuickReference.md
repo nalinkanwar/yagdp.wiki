@@ -107,9 +107,9 @@ SDL_RenderGetViewport(<rndrr>, SDL_Rect) : Get current viewport for that rendere
 --------------------------------------------------
 
 SDL_PollEvent(<&event>):
-	e.type : Lots of different types, few notable are : SDL_KEYDOWN, SDL_KEYUP, SDL_MOUSEMOTION, SDL_MOUSEBUTTONDOWN, SDL_MOUSEBUTTONUP, SDL_QUIT, SDL_WINDOWEVENT  
-
-	e.key.keysym.sym : keyboard event; returns SDLK_UP, SDLK_DOWN, SDLK_LEFT, SDLK_RIGHT, SDLK_ENTER, SDLK_ESCAPE and so on
+        e.type : Lots of different types, few notable are : SDL_KEYDOWN, SDL_KEYUP, SDL_MOUSEMOTION, SDL_MOUSEBUTTONDOWN, SDL_MOUSEBUTTONUP, SDL_QUIT, SDL_WINDOWEVENT  
+ 
+        e.key.keysym.sym : keyboard event; returns SDLK_UP, SDLK_DOWN, SDLK_LEFT, SDLK_RIGHT, SDLK_ENTER, SDLK_ESCAPE and so on
 		scancode is 'physical keycode' and keycode is 'virtual keycode', we use keycode mostly unless physical location of keys matter
 
 
