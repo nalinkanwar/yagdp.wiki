@@ -1,4 +1,5 @@
-------------------------- Generic ----------------------------
+#### Generic ####
+------------------
 
 SDL_Init(<subsys>) : Main Init function for SDL
 		can optionally pass argument for initing subsystems e.g. SDL_INIT_VIDEO, SDL_INIT_EVENTS, SDL_INIT_EVERYTHING, SDL_INIT_AUDIO, SDL_INIT_TIMER etc. 
@@ -10,18 +11,20 @@ SDL_GetError() : errno is set on error and this function gives us info about it
 
 SDL_Quit()
 
------------------- SDL_Window : Main window class ----------------------
+#### SDL_Window : Main window class ####
+-----------------------------------------
 
 SDL_CreateWindow(Title, Pos X, Pos Y, Width, Height, Flags) :
-	pos constants -> SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_UNDEFINED
-	few useful flags -> SDL_WINDOW_FULLSCREEN, SDL_WINDOW_RESIZABLE, SDL_WINDOW_HIDDEN, SDL_WINDOW_BORDERLESS, SDL_WINDOW_FULLSCREEN_DESKTOP
+	pos constants > SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_UNDEFINED
+	few useful flags > SDL_WINDOW_FULLSCREEN, SDL_WINDOW_RESIZABLE, SDL_WINDOW_HIDDEN, SDL_WINDOW_BORDERLESS, SDL_WINDOW_FULLSCREEN_DESKTOP
 
 SDL_UpdateWindowSurface(window) : This is like flip; it switches framebuffers to show updated framebuffer; call when you are done drawing to that surface.
 
 SDL_DestroyWindow(<window>)
 
 
----------------- SDL_Surface : Drawing area for a window --------------
+#### SDL_Surface : Drawing area for a window ####
+-------------------------------------------------
 
 SDL_GetWindowSurface(window) : Get handle of the surface(i.e. SDL_Surface) of window
 
@@ -35,7 +38,7 @@ SDL_BlitScaled(<surface>, <src surface SDL_Rect/NULL>, <dst surface>, <dst SDL_R
 	This won't truncate a surface but scale it, while SDL_BlitSurface will if src > dst
 
 SDL_ConvertSurface(<surface>), SDL_PixelFormat, 0) : Converts loaded sprites to surface's pixel format for optimized blitting
-	You should convert each of your loaded files to window's format usually using <surface>->format.
+	You should convert each of your loaded files to window's format usually using <surface>>format.
 	Don't forget to get rid of old surface! Last argument is deprecated & for 1.2 compat
 
 SDL_SetColorKey(<surface>, <0/1>, <color>) : This sets the transparent color for the texture. This will very useful for us.
@@ -56,7 +59,8 @@ SDL_GetRGBA(<color>, <format>, <&r>, <&g>, <&b>, <&a>)
 
 SDL_FreeSurface(<surface>)
 
--------------------- SDL_Texture : Hardware accelerated drawing ----------------
+#### SDL_Texture : Hardware accelerated drawing ####
+----------------------------------------------------
 
 
 SDL_CreateTextureFromSurface(<rndrr>, <surface>): 
@@ -72,9 +76,10 @@ SDL_SetTextureBlendMode(<texture>, <blendmode>) : Texture specific blend mode; R
 
 SDL_DestroyTexture(<texture>)
 
------------------------- SDL_Renderer: Context variable for Rendering ------------------------
+#### SDL_Renderer: Context variable for Rendering ####
+------------------------------------------------------
 
-SDL_CreateRenderer(<window>, <index/-1>, <flags>): Create a 2D rendering context for the window
+SDL_CreateRenderer(<window>, <index/1>, <flags>): Create a 2D rendering context for the window
 		indexes: SDL_RENDERER_SOFTWARE(fallback), SDL_RENDERER_ACCELERATED (hw), SDL_RENDERER_PRESENTVSYNC (vsync, 'or' with other two flags)
 
 
@@ -98,7 +103,8 @@ SDL_RenderSetViewport(<rndrr>, SDL_Rect/NULL) :
 
 SDL_RenderGetViewport(<rndrr>, SDL_Rect) : Get current viewport for that renderer
 
------------- SDL_Event : Event handling routines (just like epoll, select etc) ------------------
+#### SDL_Event :(just like epoll, select etc) ####
+--------------------------------------------------
 
 SDL_PollEvent(<&event>):
 	e.type : Lots of different types, few notable are : SDL_KEYDOWN, SDL_KEYUP, SDL_MOUSEMOTION, SDL_MOUSEBUTTONDOWN, SDL_MOUSEBUTTONUP, SDL_QUIT, SDL_WINDOWEVENT  
@@ -107,7 +113,8 @@ SDL_PollEvent(<&event>):
 		scancode is 'physical keycode' and keycode is 'virtual keycode', we use keycode mostly unless physical location of keys matter
 
 
----------------------------- Render Primitives ----------------------------
+#### Render Primitives ####
+---------------------------
 
 SDL_Point : Pixel in Rendering method <point>.x & <point>.y
 SDL_Rect: Basic rectangle object for SDL has x,y,w,h for specifying parameters
