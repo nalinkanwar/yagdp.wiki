@@ -14,6 +14,8 @@ This is where we will store things that motivate us:
 
     Look at the games people make; someday I want to participate.
 
+    [Ludum Dare 46 Good Games](https://www.youtube.com/playlist?list=PLLvo6-XrH1fm5p-HdVOkog7vpyki9ulRW)
+
 3. Demoscene (Dark Bit Factory):
 
     http://www.dbfinteractive.com/forum/index.php?board=9.0
