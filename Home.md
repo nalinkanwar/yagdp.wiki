@@ -8,7 +8,7 @@ Current Plan:
       - Input handling & Sprite loading      
       
 2. A 2D scrolling shmup (Shoot 'em up; think 1942 or B-Wings):
-      - Managing multiple objects on the screen
+      - Animation; Managing multiple objects on the screen
       - Basic Enemy AI
       - Better collision detection
       - Framerate management
