@@ -5,10 +5,11 @@ Current Plan:
 1. Tetris:
       - Basic collision detection
       - Managing 'game states'
-      - Input handling & Sprite loading      
+      - Input handling & Sprite loading
+      - Animating sprites
       
 2. A 2D scrolling shmup (Shoot 'em up; think 1942 or B-Wings):
-      - Animation; Managing multiple objects on the screen
+      - Basics of animating multiple objects
       - Basic Enemy AI
       - Better collision detection
       - Framerate management
